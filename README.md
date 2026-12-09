@@ -285,13 +285,3 @@ I'd rather list these than pretend they don't exist.
 6. **Upgrade EKS** to a version in standard support.
 7. **Self-healing setup.** SLOs, alerting and automated remediation on top of the same cluster.
 
----
-
-## Things that tripped me up
-
-<!-- TODO: replace these with the real problems you hit and how you fixed them. Two or three honest entries beat a long list. -->
-
-- _Problem:_ …  
-  _Fix:_ …
-- _Problem:_ …  
-  _Fix:_ …
