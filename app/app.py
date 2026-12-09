@@ -11,7 +11,7 @@ state = {"healthy": True}
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Hello from the EKS CI/CD portfolio app",
+        "message": "Hello from the EKS CI/CD portfolio app (v2)",
         "uptime_seconds": round(time.time() - start_time, 1)
     })
 

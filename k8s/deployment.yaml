@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: eks-cicd-python-app
-          image: 690640933199.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-python-app:v1
+          image: 176246208925.dkr.ecr.ap-south-1.amazonaws.com/eks-cicd-python-app:v1
           ports:
             - containerPort: 5000
           livenessProbe:
