@@ -2,8 +2,10 @@ name: Build and Deploy to EKS
 
 on:
   push:
-    branches:
-      - main
+    branches: [ main ]
+    paths-ignore: 
+      - '**.md'
+      - 'docs/**'
 
 permissions:
   id-token: write # required for OIDC
